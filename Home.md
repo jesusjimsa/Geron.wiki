@@ -3,5 +3,6 @@ These are the main parts of the process of design:
 - [Sketches](https://github.com/jesusjimsa/Geron/wiki/Sketches)
 - [Storyboards](https://github.com/jesusjimsa/Geron/wiki/Storyboards)
 - [Wireframes](https://github.com/jesusjimsa/Geron/wiki/Wireframes)
+- [Questions, options and criteria](https://github.com/jesusjimsa/Geron/wiki/Questions,-options-and-criteria)
 
 Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa)
