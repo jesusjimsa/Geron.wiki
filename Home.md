@@ -3,4 +3,4 @@ These are the main parts of the process of design:
 - [Sketches](https://github.com/jesusjimsa/Geron/wiki/Sketches)
 - [Storyboards](https://github.com/jesusjimsa/Geron/wiki/Storyboards)
 
-Developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa)
+Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa)
