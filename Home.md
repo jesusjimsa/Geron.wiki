@@ -2,5 +2,6 @@ This is the wiki for the project Geron, for the subject of Human-Computer Intera
 These are the main parts of the process of design:
 - [Sketches](https://github.com/jesusjimsa/Geron/wiki/Sketches)
 - [Storyboards](https://github.com/jesusjimsa/Geron/wiki/Storyboards)
+- [Wireframes](https://github.com/jesusjimsa/Geron/wiki/Wireframes)
 
 Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa)
