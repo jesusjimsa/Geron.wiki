@@ -7,6 +7,7 @@ These are the main parts of the process of design:
 - Branding:
     - [Logo](https://github.com/jesusjimsa/Geron/wiki/Logo)
     - [Colours](https://github.com/jesusjimsa/Geron/wiki/Colours)
+- [Personas](https://jesusjimsa.github.io/Geron/personas.html)
 - [Scholarly HTML documentation](https://jesusjimsa.github.io/Geron/scholarly.html)
 
 Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa).
