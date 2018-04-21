@@ -1,6 +1,6 @@
 This is the wiki for the project Geron, for the subject of Human-Computer Interaction in the UAIC.  
 These are the main parts of the process of design:
 - [Sketches](https://github.com/jesusjimsa/Geron/wiki/Sketches)
-- [https://github.com/jesusjimsa/Geron/wiki/Storyboards](Storyboards)
+- [Storyboards](https://github.com/jesusjimsa/Geron/wiki/Storyboards)
 
 Developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa)
