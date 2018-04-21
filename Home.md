@@ -4,7 +4,9 @@ These are the main parts of the process of design:
 - [Storyboards](https://github.com/jesusjimsa/Geron/wiki/Storyboards)
 - [Wireframes](https://github.com/jesusjimsa/Geron/wiki/Wireframes)
 - [Questions, options and criteria](https://github.com/jesusjimsa/Geron/wiki/Questions,-options-and-criteria)
-- [Logo](https://github.com/jesusjimsa/Geron/wiki/Logo)
+- Branding:
+    - [Logo](https://github.com/jesusjimsa/Geron/wiki/Logo)
+    - [Colours](https://github.com/jesusjimsa/Geron/wiki/Colours)
 - [Scholarly HTML documentation](https://jesusjimsa.github.io/Geron/scholarly.html)
 
 Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa).
