@@ -5,4 +5,4 @@ These are the main parts of the process of design:
 - [Wireframes](https://github.com/jesusjimsa/Geron/wiki/Wireframes)
 - [Questions, options and criteria](https://github.com/jesusjimsa/Geron/wiki/Questions,-options-and-criteria)
 
-Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa)
+Design and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa).
