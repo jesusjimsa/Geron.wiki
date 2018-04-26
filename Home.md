@@ -10,5 +10,3 @@ These are the main parts of the process of design:
 - [Personas](https://jesusjimsa.github.io/Geron/Personas/Personas.html)
 - [User flow](https://github.com/jesusjimsa/Geron/wiki/User-flow)
 - [Scholarly HTML documentation](https://jesusjimsa.github.io/Geron/scholarly.html)
-
-Designed and developed with love by [Jesús Jiménez Sánchez](https://github.com/jesusjimsa).
